@@ -1,0 +1,7 @@
+node_modules/
+bot/node_modules/
+bot/dist/
+bot/.env
+bot/logs/
+*.log
+.DS_Store
